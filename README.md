@@ -21,5 +21,3 @@ Currently the file paths used are absolute and hence would need to be changed as
 
 When the code is run please run it in the same order
 
-5.results: 
- The final visualizations would be placed inside the results folder as png files
