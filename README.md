@@ -1,3 +1,8 @@
+Currently only the Notebooks are uploaded as there is a size issue to upload the data files.
+
+The data can be found here: https://drive.google.com/file/d/1LWjGwHfO4NWYuaHkcVxo1PKoYU9IcbWa/view?usp=drive_link
+Please request acccess to have access to all the data files. 
+
 The File structure is arranged such that 
 1. data/original - has the 6 files used from 6 data sources as listed below:
 - Main- https://data.cityofnewyork.us/Environment/Air-Quality/c3uy-2p5r/data_preview
